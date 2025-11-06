@@ -288,7 +288,7 @@ function _MapView(props: MapViewProps, ref: ForwardedRef<Partial<RNMapView>>) {
         onBoundsChanged={_onRegionChange}
         onDragStart={_onDragStart}
         onDragEnd={_onRegionChangeComplete}
-        mapContainerStyle={{ flex: 1 }}
+        mapContainerStyle={{ flex: 1, ...props.style }}
         zoom={props.initialCamera?.zoom || 3}
         heading={props.initialCamera?.heading}
         tilt={props.initialCamera?.pitch}
