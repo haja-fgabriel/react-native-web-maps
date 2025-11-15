@@ -7,3 +7,4 @@ export { Circle } from './components/circle';
 export { Geojson } from './components/geojson';
 
 export * from './components/marker-clusterer';
+export * from './ProviderConstants';
